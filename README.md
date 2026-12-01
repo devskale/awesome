@@ -87,6 +87,7 @@ A collection of awesome curated lists of development and coding related tools an
 - [Firebase Studio](https://firebase.studio) (formerly IDX) - A free alternative to Cursor, can build mobile apps, and uses Gemini.
 - [jDoodle](https://www.jdoodle.ai/) - An online compiler and AI tool for coding.
 - [JulesGoogle](https://jules.google/) - Jules by Google
+- [Kite (kite.new)](https://kite.new/) - Design tool your AI agents and your team share: Claude/ChatGPT/Cursor/Codex connect via hosted MCP and draw real editable layers in the same file your team edits live; Figma copy, HTML/React/Tailwind export; free plan.
 - [Kombai](https://kombai.com) - Input your design files. Get high-quality HTML, CSS or React code
 - [Lovable](https://www.lovable.dev) - The fastest-growing EU-based startup ($10M ARR), features native Supabase integration, offers the best AI+no-code mix with a WYSIWYG editor, and can produce full web apps from screenshots.
 - [Lovart.ai](https://www.lovart.ai/) - A design agent who creates by your side.
