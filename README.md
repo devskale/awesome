@@ -157,6 +157,7 @@ A collection of awesome curated lists of development and coding related tools an
 - [hub.continue.dev](https://hub.continue.dev/explore/mcp) - A hub for exploring various MCP servers.
 - [mcp.so](https://mcp.so) - MCP Servers Hub, a directory of MCP servers
 - [mcpjam](https://github.com/MCPJam/inspector) - mcp test server
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 
 ## 🌐 TUI Browsing
 
